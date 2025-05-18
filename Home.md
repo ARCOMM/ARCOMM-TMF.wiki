@@ -12,7 +12,7 @@ Setting up notepad++
 
 [ORBAT](https://github.com/ARCOMM/ARCOMM-TMF/wiki/ORBAT) - Handles group markers and the orbat briefing page
 
-ACRE2 component - Handles language and radio assignment.
+[ACRE2](https://github.com/ARCOMM/ARCOMM-TMF/wiki/ACRE2) - Handles language and radio assignment.
 
 Briefing component - Handles player briefing scripts.
 
