@@ -2,12 +2,13 @@
 
 ## The "Do's and Don'ts" of mission making at 1Tac!
 
-**DO NOT:**
+### DO NOT:
 
 * modify the ACE medical settings
 * modify AI skill settings
 * modify mod settings unless discussed with a mission testing host.
-**DO:**
+
+### DO:
 
 * Test your mission thoroughly before uploading it for group testing.
 * Use TMF for your mission
