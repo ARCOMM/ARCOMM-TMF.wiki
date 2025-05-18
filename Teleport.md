@@ -18,7 +18,7 @@ Every unit on the map.
 
 **Groups of synchronized units** - Every units group members that synced to the module.
 
-**Every unit on side** - Every unit on the synced side of the synced unit.
+**Every unit on side** - Every unit on the side of the synced unit.
 
 ### Time limit
 The time before the teleport action will disappear in seconds.
