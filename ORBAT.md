@@ -1,11 +1,12 @@
 # ORBAT
 This page details how you can customize the ORBAT. The ORBAT deals with configuring the structure of the players' forces. This controls how information is presented on the briefing page and with the ingame map markers as pictured below:
 
-orbat_briefing_page.jpgorbat_map_markers.jpg
+orbat_briefing_page.jpg
+orbat_map_markers.jpg
 
 The map markers and briefing page both use the same data regarding the hierarchy.
 
-There are three concepts you need to be familiar with units, groups and virtual groups.
+There are three concepts you need to be familiar with **units**, **groups** and **virtual groups.**
 
 ## Unit Markers
 Units can have have specialist markers attached to them. These markers follow them on the map and are displayed to them on the ORBAT briefing page. These can be setup directly by right clicking on a unit in eden and going to the attributes page. Marker text is rendered next to the unit. By default this is configured for medics, squad leaders and the platoon sergeant.
@@ -22,7 +23,7 @@ Once you have configured the markers for your groups and units. You may want to 
 
 To create and manage the virtual groups you need to use the ORBAT tool. The ORBAT tool also allows you review the group and unit markers.
 
-You can access the ORBAT tool in eden by clicking on the 'Teamwork' entry in the top tool-bar in eden and selecting “ORBAT Settings”. You will then be presented with the following tool.
+You can access the ORBAT tool in eden by clicking on the 'Teamwork' entry in the top tool-bar in eden and selecting "ORBAT Settings". You will then be presented with the following tool.
 
 orbat_eden.jpg
 
