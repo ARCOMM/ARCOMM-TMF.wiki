@@ -38,10 +38,10 @@ Casualty cap - End mission when a certain number of causalities has occurred.
 [Artillery](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Artillery) - Artillery module
 
 ### Pre-configured component documentation:
-Patrol generator - Patrol generator
+[Patrol generator](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Patrol-Generator) - Patrol generator
 
-Spectator system
+[Spectator](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Spectator) - The spectator system
 
 Respawn system - Allows admins to respawn players in spectator.
 
-Mission standards
+[1Tac Mission Standards](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Mission-Standards)
