@@ -1,5 +1,5 @@
 # Admin Respawn
-This component is not configurable by the mission maker. It is rather a feature designed for admins to use. It allows respawning players in spectator. Currently it is not easily accessible in TMF. It can be opened by running the following code or by using the 1Tac admin tool
+This component is not configurable by the mission maker. It is rather a feature designed for admins to use. It allows respawning players in spectator. Currently it is not easily accessible in TMF. It can be opened by running the following code or by using the [1Tac admin tool](https://github.com/Sniperhid/1tac_admin).
 ```sqf
 createDialog 'respawnMenuDialog';
 ```
