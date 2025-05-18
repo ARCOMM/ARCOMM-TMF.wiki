@@ -1,5 +1,7 @@
 ## Welcome to the ARCOMM-TMF wiki!
 
+# NOTE: This wiki is a direct copy of the Team One Tactical Wiki. It has not been edited to confirm to ARCOMM mission requirements.
+
 ### Getting Started:
 Mission Making Guidelines
 
