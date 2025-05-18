@@ -8,7 +8,7 @@ Setting up your first mission
 Setting up notepad++
 
 ### Core component documentation:
-Gear assignment - Handles the TMF system for giving players equipment.
+[Gear Assignment](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Gear-Assignment) - Handles the TMF system for giving players equipment.
 
 ORBAT - Handles group markers and the orbat briefing page
 
