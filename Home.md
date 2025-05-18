@@ -3,11 +3,11 @@
 # NOTE: This wiki is a direct copy of the Team One Tactical Wiki. It has not been edited to confirm to ARCOMM mission requirements.
 
 ### Getting Started:
-Mission Making Guidelines
+[Mission Making Guidelines](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Mission-Making-Guidelines)
 
-Setting up your first mission
+[Setting up your first mission](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Setting-Up-Your-First-Mission)
 
-Setting up notepad++
+[Setting up notepad++](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Setting-up-notepad--)
 
 ### Core component documentation:
 [Assign Gear](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Gear-Assignment) - Handles the TMF system for giving players equipment.
