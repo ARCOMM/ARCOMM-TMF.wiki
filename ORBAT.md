@@ -2,6 +2,7 @@
 This page details how you can customize the ORBAT. The ORBAT deals with configuring the structure of the players' forces. This controls how information is presented on the briefing page and with the ingame map markers as pictured below:
 
 orbat_briefing_page.jpg
+
 orbat_map_markers.jpg
 
 The map markers and briefing page both use the same data regarding the hierarchy.
