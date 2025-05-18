@@ -14,14 +14,14 @@ Setting up notepad++
 
 [ACRE2](https://github.com/ARCOMM/ARCOMM-TMF/wiki/ACRE2) - Handles language and radio assignment.
 
-Briefing component - Handles player briefing scripts.
+[Briefing](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Briefing) - Handles player briefing scripts.
 
-Autotest component - Offers some simple automatic testing
+[Autotest](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Autotest) - Offers some simple automatic testing
 
 ### Modules documentation:
-Teleport - Teleport system
+[Teleport](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Teleport) - Teleport system
 
-Safestart - Safestart system
+[SafeStart](https://github.com/ARCOMM/ARCOMM-TMF/wiki/SafeStart) - Safestart system
 
 Parachute deploy - Deployment system.
 
