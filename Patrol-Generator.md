@@ -1,7 +1,7 @@
 # Patrol Generator
 The patrol generator is a utility for generating patrols for AI squads.
 
-There are four settings
+## Settings:
 
 ### Shape
 Circle OR Rectangle
