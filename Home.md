@@ -29,14 +29,13 @@ Setting up notepad++
 
 Casualty cap - End mission when a certain number of causalities has occurred.
 
-
 [Garrison](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Garrison) - Garrison module
 
-Wave spawner - Wave spawner module
+[Wave Spawner](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Wave-Spawner) - Wave spawner module
 
-AI Hunt Module - Make AI search and hunt down units.
+[AI Hunt](https://github.com/ARCOMM/ARCOMM-TMF/wiki/AI-Hunt) - Make AI search and hunt down units.
 
-Artillery - Artillery module
+[Artillery](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Artillery) - Artillery module
 
 ### Pre-configured component documentation:
 Patrol generator - Patrol generator
