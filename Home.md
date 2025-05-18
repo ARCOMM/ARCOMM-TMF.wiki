@@ -23,13 +23,14 @@ Setting up notepad++
 
 [SafeStart](https://github.com/ARCOMM/ARCOMM-TMF/wiki/SafeStart) - Safestart system
 
-Parachute deploy - Deployment system.
+[Parachute deploy](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Parachute-Deploy) - Deployment system.
 
-Spectator objective - Display objectives in spectator.
+[Spectator Objective](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Spectator-Objective) - Display objectives in spectator.
 
 Casualty cap - End mission when a certain number of causalities has occurred.
 
-Garrison - Garrison module
+
+[Garrison](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Garrison) - Garrison module
 
 Wave spawner - Wave spawner module
 
