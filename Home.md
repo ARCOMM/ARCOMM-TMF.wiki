@@ -44,6 +44,6 @@ Casualty cap - End mission when a certain number of causalities has occurred.
 
 [Spectator](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Spectator) - The spectator system
 
-Respawn system - Allows admins to respawn players in spectator.
+[Respawn](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Admin-Respawn) - Allows admins to respawn players in spectator.
 
 [1Tac Mission Standards](https://github.com/ARCOMM/ARCOMM-TMF/wiki/Mission-Standards)
